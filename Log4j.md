@@ -18,3 +18,14 @@ RMI (Remote Method Invocation): [https://blogs.juniper.net/en-us/threat-research
 [https://www.javatpoint.com/RMI](https://www.javatpoint.com/RMI)
 
 RMI (Remote Method Invocation) provides a mechanism for creating distributed Java applications. The RMI allows an object to invoke methods on an object running in another JVM.
+
+# Objectives
+* Writing a python script to make a web server vulnerable to log4j.
+* Writing a script to scan for log4j vulnerability 
+* Setting up the environment for testing (two VMs)
+
+# Referneces
+* [https://www.youtube.com/watch?v=uyq8yxWO1ls&t=95s](https://www.youtube.com/watch?v=uyq8yxWO1ls&t=95s)
+* [https://www.dynatrace.com/news/blog/what-is-log4shell/](https://www.dynatrace.com/news/blog/what-is-log4shell/)
+* [https://blogs.juniper.net/en-us/threat-research/log4j-vulnerability-attackers-shift-focus-from-ldap-to-rmi#:~:text=RMI%20is%20a%20mechanism%20that,related%20to%20the%20remote%20object.](https://blogs.juniper.net/en-us/threat-research/log4j-vulnerability-attackers-shift-focus-from-ldap-to-rmi#:~:text=RMI%20is%20a%20mechanism%20that,related%20to%20the%20remote%20object.)
+* [https://www.javatpoint.com/RMI](https://www.javatpoint.com/RMI)
