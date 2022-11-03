@@ -4,7 +4,7 @@ Here I will be forcing on text4shell vulnerability. this project will focus on h
 # Project Information
 * [Project Milestone](https://github.com/hasanhashim1/CCC-410ITS/milestone/1)
 * [Project Kanban](https://github.com/users/hasanhashim1/projects/3/views/1)
-* [Project 2 Documentation](https://github.com/hasanhashim1/CCC-410ITS/wiki/Design-Project-2-Demonstration)
+* [Project 2 Documentation and Demo](https://github.com/hasanhashim1/CCC-410ITS/wiki/Design-Project-2-Demonstration)
 
 # tasks for Week 1 to Week 3
 * research more about text4shell
