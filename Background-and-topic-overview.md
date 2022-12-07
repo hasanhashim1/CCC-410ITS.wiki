@@ -1,0 +1,4 @@
+# Pentesting Target
+Pentesting target will help the student to learn how hackers attack your system. I will be building a target that is vulnerable to Text4shell. I'm also trying to build a GUI application that makes a target vulnerable to whatever you wanted it to be vulnerable to. I will also add more vulnerabilities like log4j/log4shell.
+
+Due to the similarity of Text4Shell and Log4Shell, both are remote code execution vulnerabilities. In contrast, Log4Shell is far more likely to become widely spread than Text4Shell. This is because Log4Shell occurred in a method that should have consumed data, which should have been trusted. Due to the fact that Text4Shell was designed to implement string interpolation, developers must write their own safeguards when using it.
