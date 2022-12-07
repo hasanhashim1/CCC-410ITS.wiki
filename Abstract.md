@@ -1,0 +1,2 @@
+# Abstract
+Pentesting is really important to see the vulnerabilities of a system or device that could hardware or software. One vulnerability that I will be focusing on is Text4shell so many systems are vulnerable to Text4shell. Building a system that is vulnerable to Text4shell will help the student to practice their Pentesting skill. I believe that this capstone will be useful for the 200s courses level, also it shows the students the point of Pentesting and that we as cybersecurity or any ITs student care about the security of the system.
