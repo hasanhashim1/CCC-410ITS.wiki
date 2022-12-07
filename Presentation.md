@@ -4,6 +4,6 @@
 * [Accomplishments](https://github.com/hasanhashim1/CCC-410ITS/wiki/Accomplishments)
 
 ## The plan for Spring 2023
-* Tasks table
+* [Tasks for Spring 23](https://github.com/users/hasanhashim1/projects/5/views/1)
 
 * Backup video demo
