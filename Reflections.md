@@ -1,3 +1,9 @@
 # Week 02 Reflection
 
 This week I did the following tasks: installed the VM to prepare to build the vulnerable on it, and built a website for the targets. One issue that I'm having is that whenever I save the root flag and restart the docker image it deletes itself. I learned how to add a website in the docker image to make it vulnerable. I really had fun building it.
+
+# Week 03 Reflection
+
+This week I finished the Pentesting target that is vulnerable to Text4shell. I build a Docker image using spring that is vulnerable for the students to attack. I did not have any problems it's going smooth so far. The only thing left is to build a pentesting report and spring report to finish up sprint 1. There is one changing for next sprint, I will doing some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
+
+
