@@ -10,3 +10,5 @@ In this sprint, I'm trying to create a pen-testing target vulnerable to Text4she
 
 
 [Kanban Board](https://github.com/users/hasanhashim1/projects/3/views/1)
+
+[Sprint 1 Documentation](https://github.com/hasanhashim1/CCC-410ITS/wiki/Sprint-1-Documentation)
