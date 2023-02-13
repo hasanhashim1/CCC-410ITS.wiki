@@ -6,4 +6,5 @@ This week I did the following tasks: installed the VM to prepare to build the vu
 
 This week I finished the Pentesting target that is vulnerable to Text4shell. I build a Docker image using spring that is vulnerable for the students to attack. I did not have any problems it's going smooth so far. The only thing left is to build a pentesting report and spring report to finish up sprint 1. There is one changing for next sprint, I will doing some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
 
-
+# Week 04 Reflection
+I finished the Pentesting target that is vulnerable to Text4shell. I did some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
