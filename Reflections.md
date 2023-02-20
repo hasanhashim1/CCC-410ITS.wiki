@@ -8,3 +8,6 @@ This week I finished the Pentesting target that is vulnerable to Text4shell. I b
 
 # Week 04 Reflection
 I finished the Pentesting target that is vulnerable to Text4shell. I built a pen-testing report and sprint report to finish up sprint 1. I did some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
+
+# Week 04 Reflection
+I did a lot of research about Wazuh and how it works. My next step is to install it and try it, next I will apply the viability and try to hack it. After hacking it I will add a flag for the student to find.
