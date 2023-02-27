@@ -13,7 +13,7 @@ I finished the Pentesting target that is vulnerable to Text4shell. I built a pen
 I did a lot of research about Wazuh and how it works. My next step is to install it and try it, next I will apply the viability and try to hack it. After hacking it I will add a flag for the student to find.
 
 
-# Week 05 Reflection
+# Week 06 Reflection
 I installed the target (Kali) and the victim (Ubuntu) I installed Wazuh on Ubuntu. It is ready I just need to finish up the sprint report and the Pentesting report. I also need to add this target to my website so anyone can access it.
 
 
