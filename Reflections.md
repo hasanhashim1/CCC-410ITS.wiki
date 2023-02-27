@@ -4,10 +4,19 @@ This week I did the following tasks: installed the VM to prepare to build the vu
 
 # Week 03 Reflection
 
-This week I finished the Pentesting target that is vulnerable to Text4shell. I build a Docker image using spring that is vulnerable to the students to attack. I did not have any problems it's going smoothly so far. The only thing left is to build a pen-testing report and spring report to finish up sprint 1. There is one change for the next sprint, I will do some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
+This week I finished the Pentesting target that is vulnerable to Text4shell. I build a Docker image using spring that is vulnerable to the students attack. I did not have any problems it's going smoothly so far. The only thing left is to build a pen-testing report and spring report to finish up sprint 1. There is one change for the next sprint, I will do some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
 
 # Week 04 Reflection
 I finished the Pentesting target that is vulnerable to Text4shell. I built a pen-testing report and sprint report to finish up sprint 1. I did some research about wazuh and its new vulnerability that was found by [Devin Paden](https://greenmountaincyber.com/blog/feature-or-vulnerability/).
 
-# Week 04 Reflection
+# Week 05 Reflection
 I did a lot of research about Wazuh and how it works. My next step is to install it and try it, next I will apply the viability and try to hack it. After hacking it I will add a flag for the student to find.
+
+
+# Week 05 Reflection
+I installed the target (Kali) and the victim (Ubuntu) I installed Wazuh on Ubuntu. It is ready I just need to finish up the sprinting report and the Pentesting report. I also need to add this target to my website so anyone can access it.
+
+
+
+
+
