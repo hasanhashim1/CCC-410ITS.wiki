@@ -14,7 +14,7 @@ I did a lot of research about Wazuh and how it works. My next step is to install
 
 
 # Week 05 Reflection
-I installed the target (Kali) and the victim (Ubuntu) I installed Wazuh on Ubuntu. It is ready I just need to finish up the sprinting report and the Pentesting report. I also need to add this target to my website so anyone can access it.
+I installed the target (Kali) and the victim (Ubuntu) I installed Wazuh on Ubuntu. It is ready I just need to finish up the sprint report and the Pentesting report. I also need to add this target to my website so anyone can access it.
 
 
 
