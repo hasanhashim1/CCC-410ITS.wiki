@@ -16,6 +16,8 @@ I did a lot of research about Wazuh and how it works. My next step is to install
 # Week 06 Reflection
 I installed the target (Kali) and the victim (Ubuntu) I installed Wazuh on Ubuntu. It is ready I just need to finish up the sprint report and the Pentesting report. I also need to add this target to my website so anyone can access it.
 
+# Week 06 Reflection
+Done from creating a target for Wazuh. I also created an FTP server, so that way the students will get into the FTP, and from there they will get to the files that are related to the Wazuh to get the login for Wazuh. After login in to Wazuh, they will add a backdoor so they can go back into the system.
 
 # Week 08 Reflection
 I researched how a router works, and how to use Kali to get the password of a router. By connecting a wireless router with a modem, you can make quick and easy connections. Information can be received from the internet and transmitted to it through this method. Built-in antennas allow the router to communicate with your Wi-Fi network in your home. Your home network devices will have internet access through this.
