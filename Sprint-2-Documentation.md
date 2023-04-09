@@ -97,11 +97,7 @@ The second part of the code sets up another <localfile> configuration in the oss
   </localfile>
 ```
 
-
-
-
-
-
+To gain further insights, we recommend visiting the comprehensive documentation authored by Devin Paden, available at the following [link](https://greenmountaincyber.com/blog/feature-or-vulnerability/) https://greenmountaincyber.com/blog/feature-or-vulnerability. Devin Paden's work provides valuable information on the Wazuh.
 
 
 
