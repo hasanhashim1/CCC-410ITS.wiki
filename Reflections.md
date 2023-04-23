@@ -28,3 +28,5 @@ During this sprint, significant progress was made toward achieving the objective
 # Week 10 Reflection
 During the past week, significant progress was made in building the pentesting target for students, specifically in configuring the router with default settings and passwords. The entire process was carefully documented to ensure reproducibility and consistency. Additionally, security measures were implemented, including isolating the target network and setting up firewalls to create a controlled and safe environment for students to practice ethical hacking. 
 
+# Final Reflection
+Developing ethical hacking targets and simulated environments is a good way to provide a safe platform for people to learn and practice ethical hacking skills. These platforms can help to promote responsible and ethical use of pentesting techniques, as well as equip individuals with the knowledge and skills to identify and mitigate potential cybersecurity vulnerabilities in real-world scenarios. By doing so, we can enhance cybersecurity practices and reduce the risk of cyber-attacks.
